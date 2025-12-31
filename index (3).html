@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 AI Photo Editor | TakeBD60</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* বেসিক রিসেট */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+        /* ব্যাকগ্রাউন্ড ডিজাইন */
+        body {
+            background-color: #0f172a;
+            background-image: radial-gradient(at center, #1e293b 0%, #0f172a 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* মেইন কার্ড */
+        .container {
+            background: #1e293b;
+            width: 100%;
+            max-width: 600px;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+            border: 1px solid #334155;
+            text-align: center;
+        }
+
+        /* টাইটেল ডিজাইন */
+        h2 {
+            font-size: 24px;
+            margin-bottom: 5px;
+            color: #38bdf8; /* হালকা নীল */
+        }
+        
+        .badge {
+            background: #38bdf8;
+            color: #000;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        /* প্রম্পট বক্স */
+        .prompt-box {
+            background: #0f172a;
+            border: 2px dashed #475569;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: left;
+            margin: 20px 0;
+            position: relative;
+        }
+
+        .prompt-text {
+            color: #cbd5e1;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.6;
+            height: 150px;
+            overflow-y: auto;
+            white-space: pre-wrap;
+        }
+
+        /* বাটন ডিজাইন */
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            flex-direction: column;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .btn-copy {
+            background: #334155;
+            color: #fff;
+            border: 1px solid #475569;
+        }
+        .btn-copy:hover { background: #475569; }
+
+        .btn-create {
+            background: linear-gradient(135deg, #2563eb, #0ea5e9);
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(14, 165, 233, 0.3);
+        }
+        .btn-create:hover { transform: translateY(-2px); }
+
+        /* ফুটার */
+        .footer {
+            margin-top: 25px;
+            font-size: 13px;
+            color: #94a3b8;
+        }
+        .footer a { color: #38bdf8; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- হেডার -->
+        <span class="badge">Trending 2026</span>
+        <h2>AI Photo Editor Prompt</h2>
+        <p style="color: #94a3b8; font-size: 14px;">Copy the code below to create your stylish photo.</p>
+
+        <!-- প্রম্পট এরিয়া -->
+        <div class="prompt-box">
+            <div id="promptCode" class="prompt-text">An ultra-realistic 8K cinematic portrait of a trendsetting young Indian boy welcoming the year 2026. The boy has a fresh, handsome face with smooth glowing skin and absolutely NO beard or mustache (100% clean-shaven). He sports a thick, stylish, hero-like voluminous hairstyle with a modern fade. He is wearing a futuristic, high-fashion layered outfit suitable for the new year. Background features a massive, glowing neon '2026' sign in a modern city street at night with festive golden bokeh lighting. Confident smile, South Asian features, masterpiece.</div>
+        </div>
+
+        <!-- অ্যাকশন বাটন -->
+        <div class="btn-group">
+            <button class="btn-copy" onclick="handleAction('copy')">
+                <i class="fas fa-copy"></i> Copy Prompt
+            </button>
+            
+            <button class="btn-create" onclick="handleAction('create')">
+                <i class="fas fa-magic"></i> Create Now
+            </button>
+        </div>
+
+        <!-- ফুটার -->
+        <div class="footer">
+            Designed by <a href="https://takebd60.blogspot.com">TakeBD60</a>
+        </div>
+    </div>
+
+    <!-- লজিক স্ক্রিপ্ট (আপনার অ্যাড সিস্টেম) -->
+    <script>
+        // আপনার দেওয়া অ্যাড লিংকগুলো
+        const adLinks = [
+            "https://www.effectivegatecpm.com/udsrdscws?key=e86a4d3fecbee01eb939d15ff9a39739",
+            "https://www.effectivegatecpm.com/rmre8as9s?key=e7d9a2391d5b253c8687fb86d94d72db",
+            "https://www.effectivegatecpm.com/vrs7ne09t?key=369ca8ac0acb549bffbd64d769ebcb44",
+            "https://www.effectivegatecpm.com/gnnzj6gx?key=7c833d418b030b96241683e58ff0f03c",
+            "https://www.effectivegatecpm.com/xt8yss7s?key=f5b123b8d71f60604b2f2fe82c63dab7"
+        ];
+
+        let clickCounter = 0;
+        const clickLimit = 2; // ২ বার অ্যাড দেখাবে
+
+        // র‍্যান্ডম অ্যাড লিঙ্ক সিলেক্ট করা
+        function getRandomLink() {
+            const randomIndex = Math.floor(Math.random() * adLinks.length);
+            return adLinks[randomIndex];
+        }
+
+        function handleAction(action) {
+            if (clickCounter < clickLimit) {
+                // ২ বারের কম ক্লিক হলে অ্যাড ওপেন হবে
+                window.open(getRandomLink(), '_blank');
+                clickCounter++;
+            } else {
+                // ২ বার হয়ে গেলে আসল কাজ হবে
+                if (action === 'copy') {
+                    const code = document.getElementById("promptCode").innerText;
+                    navigator.clipboard.writeText(code);
+                    alert("Prompt Copied! ✅");
+                } else if (action === 'create') {
+                    window.open("https://www.bing.com/images/create", "_blank");
+                }
+            }
+        }
+    </script>
+
+</body>
+</html>
